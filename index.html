@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlbumViaje</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section id="gallery" class="gallery-section">
+        <div class="cover">
+          <div class="cover__content">
+            <p class="cover__eyebrow">AlbumViaje</p>
+            <h1>Nuestro Viaje a Turquía</h1>
+            <p class="cover__description">Recuerda cada instante en dos libros: fotos y videos.</p>
+          </div>
+          <button id="musicToggle" class="button button--secondary music-toggle" type="button">Reproducir música</button>
+        </div>
+
+        <p id="albumStatus" class="album-status">Cargando álbum…</p>
+
+        <div class="book-collection">
+          <div class="book-collection__header">
+            <h2>Fotos</h2>
+            <div class="book-collection__controls">
+              <button id="prevPhotoPage" class="book-nav" type="button" aria-label="Página anterior">←</button>
+              <button id="nextPhotoPage" class="book-nav" type="button" aria-label="Página siguiente">→</button>
+            </div>
+          </div>
+          <div class="book-shell">
+            <div id="photoViewport" class="book-viewport"></div>
+          </div>
+        </div>
+
+        <div class="book-collection">
+          <div class="book-collection__header">
+            <h2>Videos</h2>
+            <div class="book-collection__controls">
+              <button id="prevVideoPage" class="book-nav" type="button" aria-label="Página anterior">←</button>
+              <button id="nextVideoPage" class="book-nav" type="button" aria-label="Página siguiente">→</button>
+            </div>
+          </div>
+          <div class="book-shell">
+            <div id="videoViewport" class="book-viewport"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+      <button id="lightboxClose" class="lightbox__close" aria-label="Cerrar">×</button>
+      <div class="lightbox__content" id="lightboxContent"></div>
+    </div>
+
+    <audio id="backgroundMusic" loop preload="none"></audio>
+    <script src="js/main.js"></script>
+  </body>
+</html>

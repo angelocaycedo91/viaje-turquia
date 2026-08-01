@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Local editor artifacts
+.DS_Store
+
+# Keep generated media in the repository so GitHub Pages can serve them.
+# The album static site reads these files directly from the published site.
+
+source/*
+!source/.gitkeep
