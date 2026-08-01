@@ -2,3 +2,6 @@ assets/photos/** filter=lfs diff=lfs merge=lfs -text
 assets/thumbnails/** filter=lfs diff=lfs merge=lfs -text
 assets/videos/** filter=lfs diff=lfs merge=lfs -text
 assets/music/** filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
