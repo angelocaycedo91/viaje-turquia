@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AlbumViaje
 
 AlbumViaje es una aplicación de generación de álbumes de viaje que procesa fotos `.heic` y videos `.mp4`, crea miniaturas, agrupa el contenido por día y genera una galería web moderna lista para GitHub Pages.
@@ -87,3 +88,6 @@ Eso elimina las carpetas de fotos, vídeos, miniaturas y música para que el pro
 
 - Agrega música a `assets/music/` antes de ejecutar el script para que se incluya automáticamente.
 - Si deseas más formatos de video o audio, actualiza `SUPPORTED_VIDEO_EXTS` y `SUPPORTED_MUSIC_EXTS` en `build_album.py`.
+=======
+# album-turquia
+>>>>>>> 6f1a7a2776bb3cb027d2ce242667a8ed5401e8fc
